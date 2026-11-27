@@ -1,3 +1,6 @@
 [submodule "pactum-contracts"]
 	path = pactum-contracts
 	url = https://github.com/GestLabs2-0/pactum-contracts
+[submodule "pactum-backend"]
+	path = pactum-backend
+	url = git@github.com:GestLabs2-0/pactum-backend.git
