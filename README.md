@@ -53,11 +53,11 @@ All five programs coordinate via Cross-Program Invocation (CPI) and are deployed
 
 | Program | Address (Devnet) | Role | Explorer |
 | :--- | :--- | :--- | :--- |
-| `pactum_config` | `9ESE5Ztpr8zWbLyXCyiB5QqcjxHghotT8zqJxD2S3zaT` | Global configuration, platform fee vault, CPI allowlist | [View on Explorer](https://explorer.solana.com/address/9ESE5Ztpr8zWbLyXCyiB5QqcjxHghotT8zqJxD2S3zaT?cluster=devnet) |
-| `pactum_core` | `2u1JrVasLvuGR5s3n84p5yaitHU2PGa8VjWZ7P2Eescm` | Marketplaces, offers, profiles, SAS identity, reputation | [View on Explorer](https://explorer.solana.com/address/2u1JrVasLvuGR5s3n84p5yaitHU2PGa8VjWZ7P2Eescm?cluster=devnet) |
-| `pactum_escrow` | `68ipZiXiUhsaSYSqEM3619vXgKy5CqFmNE6rYzxrXu6a` | Milestone & date-range agreements, USDC vaults, bonds | [View on Explorer](https://explorer.solana.com/address/68ipZiXiUhsaSYSqEM3619vXgKy5CqFmNE6rYzxrXu6a?cluster=devnet) |
-| `pactum_disputes` | `8vgDvWkdqhpGBPAczpmZ3DJahVgNN36soRnyw6MbfMCJ` | P2P settlement, VRF jury commit-reveal, integrator fallback | [View on Explorer](https://explorer.solana.com/address/8vgDvWkdqhpGBPAczpmZ3DJahVgNN36soRnyw6MbfMCJ?cluster=devnet) |
-| `pactum_treasury` | `HV16vUTaZ78bJP1CyH5KDWyx8NqS1MYSGdPkRsMcnSuY` | Continuous `Judge` USDC staking vaults and CPI slashing | [View on Explorer](https://explorer.solana.com/address/HV16vUTaZ78bJP1CyH5KDWyx8NqS1MYSGdPkRsMcnSuY?cluster=devnet) |
+| `pactum_config` | `GWvCWTytpdnL9TsjXwZkcamFyBQPYVWkduCAC4N11PrV` | Global configuration, platform fee vault, CPI allowlist | [View on Explorer](https://explorer.solana.com/address/9ESE5Ztpr8zWbLyXCyiB5QqcjxHghotT8zqJxD2S3zaT?cluster=devnet) |
+| `pactum_core` | `9g8fxn9YCSq4C4czHpCwn5PNpYmwEXCDN9h8qBehpQrW` | Marketplaces, offers, profiles, SAS identity, reputation | [View on Explorer](https://explorer.solana.com/address/2u1JrVasLvuGR5s3n84p5yaitHU2PGa8VjWZ7P2Eescm?cluster=devnet) |
+| `pactum_escrow` | `D3iJUBsdPpBAfVcXEXyZVXuGaCsdsAQ3rLUMhMQfGrPw` | Milestone & date-range agreements, USDC vaults, bonds | [View on Explorer](https://explorer.solana.com/address/68ipZiXiUhsaSYSqEM3619vXgKy5CqFmNE6rYzxrXu6a?cluster=devnet) |
+| `pactum_disputes` | `4W4YXjnDxL3XThzPSimX629hrp2BLDpGH2DcFqRhrfne` | P2P settlement, VRF jury commit-reveal, integrator fallback | [View on Explorer](https://explorer.solana.com/address/8vgDvWkdqhpGBPAczpmZ3DJahVgNN36soRnyw6MbfMCJ?cluster=devnet) |
+| `pactum_treasury` | `GCwpuc9nmJBCFPcVadRwcUMYSnBVZkbBfz1jhSAn1nov` | Continuous `Judge` USDC staking vaults and CPI slashing | [View on Explorer](https://explorer.solana.com/address/HV16vUTaZ78bJP1CyH5KDWyx8NqS1MYSGdPkRsMcnSuY?cluster=devnet) |
 
 - **Devnet USDC Mint:** `4zMMC9srt5Ri5X14GAgXhaHii3GnPAEERYPJgZJDncDU`
 
